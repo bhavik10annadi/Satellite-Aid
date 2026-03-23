@@ -1,0 +1,10 @@
+Add a demo mode to display safe sample incidents when live data is unavailable
+
+Implement a "Demo Mode" toggle in System Config. When active, this mode injects predefined safe incidents and fallback satellite events if live data is absent, ensuring the dashboard remains populated for demonstrations. The demo mode status is visually indicated in the Mission Control header. This functionality is controlled via a new `demo_mode` system configuration key.
+
+Replit-Commit-Author: Agent
+Replit-Commit-Session-Id: 67ebe93e-8fba-4955-99c7-868d11587185
+Replit-Commit-Checkpoint-Type: full_checkpoint
+Replit-Commit-Event-Id: 0e2603cd-8146-41d4-8cd7-93edd5918b97
+Replit-Commit-Screenshot-Url: https://storage.googleapis.com/screenshot-production-us-central1/e328b6e3-b104-4c25-8d0a-9ed39c2e56ec/67ebe93e-8fba-4955-99c7-868d11587185/peV8nPI
+Replit-Helium-Checkpoint-Created: true
